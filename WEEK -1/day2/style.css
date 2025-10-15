@@ -1,0 +1,20 @@
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+html,body{
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(112, 238, 225);
+}
+h1{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin-top: 45vh;
+    font-family: Arial, sans-serif;
+}
